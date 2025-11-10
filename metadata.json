@@ -1,0 +1,5 @@
+{
+  "name": "React RPG Virtual Tabletop",
+  "description": "A complete virtual tabletop (VTT) application for playing RPGs online, featuring an interactive battle map, token management, dynamic lighting, fog of war, dice rolling, chat, and an initiative tracker. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
